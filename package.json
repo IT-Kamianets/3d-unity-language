@@ -1,0 +1,20 @@
+{
+  "name": "com.itkamianets.3d-unity-language",
+  "version": "0.1.0",
+  "displayName": "Unity Language",
+  "description": "Two languages for a game: the English sentence in the code is the key, a missing translation shows English, and signs in the world follow the choice of the player.",
+  "unity": "6000.7",
+  "dependencies": {
+    "com.itkamianets.3d-unity-core": "0.2.0"
+  },
+  "keywords": [
+    "language",
+    "translation",
+    "localization",
+    "ukrainian",
+    "engine"
+  ],
+  "author": {
+    "name": "IT Kamianets"
+  }
+}

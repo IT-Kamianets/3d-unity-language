@@ -1,0 +1,16 @@
+{
+  "name": "ITKamianets.Engine.Language",
+  "rootNamespace": "ITKamianets.Engine.Language",
+  "references": [
+    "ITKamianets.Engine.Core"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
